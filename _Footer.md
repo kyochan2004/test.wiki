@@ -1,1 +1,0 @@
-[kyochan](https://twitter.com)
