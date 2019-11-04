@@ -1,2 +1,1 @@
-使い方(基本)
-+ = 足し算
+welcome to my page
